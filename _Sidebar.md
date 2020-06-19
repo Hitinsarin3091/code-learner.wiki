@@ -1,3 +1,3 @@
 ## Heading 1
 
-Home (https://www.google.com/)
+[Home](https://www.google.com/)
